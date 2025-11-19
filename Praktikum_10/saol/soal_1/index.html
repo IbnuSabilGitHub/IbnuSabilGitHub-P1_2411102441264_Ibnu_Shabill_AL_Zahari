@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hitung Saldo Tabungan</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body class="flex items-center justify-center min-h-screen bg-gray-900">
+  <div class="w-full max-w-md p-6 bg-white border border-gray-200 rounded-lg shadow-sm dark:bg-gray-800 dark:border-gray-700">
+    <form class="space-y-6" action="soal_1.php" method="POST">
+      <h5 class="text-xl font-medium text-gray-900 dark:text-white flex items-center gap-2">
+        <i class="fas fa-piggy-bank"></i>
+        Simulasi Saldo Tabungan
+      </h5>
+      <div>
+        <label for="saldo_awal" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white"><i class="fas fa-wallet mr-2"></i>Saldo Awal (Rp)</label>
+        <div class="relative">
+          <div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+            <i class="fas fa-money-bill-wave text-gray-400"></i>
+          </div>
+          <input type="number" id="saldo_awal" name="saldo_awal" min="0" value="1000000" required
+            class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full pl-10 p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white">
+        </div>
+      </div>
+      <div>
+        <label for="bulan" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white"><i class="fas fa-calendar-alt mr-2"></i>Jangka Waktu (bulan)</label>
+        <div class="relative">
+          <div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+            <i class="fas fa-hashtag text-gray-400"></i>
+          </div>
+          <input type="number" id="bulan" name="bulan" min="1" max="120" value="12" required
+            class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full pl-10 p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white">
+        </div>
+      </div>
+      <div class="flex gap-2">
+        <button type="submit" class="flex-1 text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 dark:bg-blue-600 dark:hover:bg-blue-700">Hitung</button>
+        <button type="reset" class="flex-1 text-white bg-red-700 hover:bg-red-800 focus:ring-4 focus:outline-none focus:ring-red-300 font-medium rounded-lg text-sm px-5 py-2.5 dark:bg-red-600 dark:hover:bg-red-700">Reset</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

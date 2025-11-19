@@ -1,0 +1,2 @@
+# Soal 1
+Seorang nasabah bank, mula-mula memiliki saldo awal Rp. 1.000.000,- disuatu bank X. Bank tersebut memiliki kebijakan memberikan bunga 3% p.a jika besar saldo kurang dari Rp. 1.100.000,- dan 4% p.a bila saldo lebih besar atau sama dengan Rp. 1.100.000,- . Perhitungan bunga dihitung dari besar saldo terakhir. Selain itu di setiap bulannya nasabah dikenai biaya administrasi Rp. 9.000,-. Buatlah script PHP untuk menentukan saldo akhir setelah N bulan. Buatlah form untuk mengisikan saldo awalnya dan N (jangka waktu tabungan).
